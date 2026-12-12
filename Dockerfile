@@ -29,7 +29,7 @@ RUN gradle clean build --no-daemon -x test
 # The Pyroscope agent jar does carry native async-profiler libraries, but it selects and extracts
 # the one matching the *runtime* platform, so it binds to this stage's glibc, not the build stage's
 # musl. Do not "harmonise" the two stages onto the same libc.
-FROM eclipse-temurin:21.0.12_8-jre-noble
+FROM eclipse-temurin:21.0.13.1_2-jre-noble
 
 WORKDIR /app
 # Copy the jar to the production image from the builder stage.
