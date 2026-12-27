@@ -1,4 +1,4 @@
-FROM gradle:9.8-jdk21-alpine AS build
+FROM gradle:9.9-jdk21-alpine AS build
 WORKDIR /code
 
 # Continuous-profiling agent, fetched before the source copy so it stays cached
